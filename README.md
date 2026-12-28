@@ -4,7 +4,7 @@ Hi MIT reviewer! I wasn't exactly sure how I should compile all of my programmin
 
 ## What Is In This Repository
 
-There are 9 projects in this repository, each which has its own folder that has its source code, and a BUILDS folder that contains folders with executables for each project. three of the projects (julia, labyrinth, and smallFarm) were programmed in C, and the other 5 were programmed in java using the processing framework. The executables for the three C projects are linux executables and the other five are windows executables that require a java runtime 17+. Sorry if that's super inconvenient!
+There are 9 projects in this repository, each which has its own folder that has its source code, and a BUILDS folder that contains folders with executables for each project. three of the projects (julia, labyrinth, and smallFarm) were programmed in C, and the other 5 were programmed in java using the processing framework. The executables for the three C projects are dynamically linked x86_64 glibc linux executables and the other five are windows executables that require a java runtime 17+. Sorry if that's super inconvenient!
 
 ## julia
 
